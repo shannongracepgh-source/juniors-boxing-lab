@@ -1,45 +1,150 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0a0a0a">
+
 <title>Junior's Boxing & Fitness Lab + Grace Body Wellness</title>
 <meta name="description" content="Boxing, fitness, recovery and wellness in Pittsburgh.">
+
 <style>
-:root{--bg:#090909;--panel:#151515;--text:#f6f6f6;--muted:#bbb;--red:#e43b32;--line:#303030;--radius:22px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}.wrap{width:min(1160px,calc(100% - 28px));margin:auto}.section{padding:70px 0}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;color:#ff8f89;font-weight:800}h1,h2,h3{line-height:1.05}.lead,.mini{color:var(--muted)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:999px;padding:13px 18px;font-weight:800;text-decoration:none;cursor:pointer;background:var(--red);color:#fff}.btn.secondary{background:#fff;color:#111}.btn.ghost{background:transparent;border:1px solid #555}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.topbar{position:sticky;top:0;z-index:40;background:rgba(9,9,9,.9);border-bottom:1px solid #252525}.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-weight:950}.brand span{color:var(--red)}.hero{min-height:78vh;display:grid;align-items:end;background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.12)),url('assets/build-09.jpeg') center/cover}.hero .content{padding:100px 0 60px}.hero h1{font-size:clamp(3rem,8vw,6.3rem);letter-spacing:-.05em;margin:.5rem 0}.hero p{max-width:760px;font-size:1.1rem}.grid{display:grid;gap:16px}.services{grid-template-columns:repeat(4,1fr);margin-top:28px}.card{background:linear-gradient(#181818,#111);border:1px solid var(--line);border-radius:var(--radius);padding:20px}.service{cursor:pointer;min-height:155px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;color:inherit}.service h3{margin:.4rem 0}.service p{color:var(--muted);margin:0}.socials{display:flex;flex-wrap:wrap;gap:10px}.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(0,0,0,.84)}.modal.open{display:flex}.modalBox{width:min(720px,100%);max-height:88vh;overflow:auto;background:#111;border:1px solid #363636;border-radius:26px;padding:25px;position:relative}.close{float:right;width:38px;height:38px;border-radius:50%;border:1px solid #444;background:#1d1d1d;color:#fff;font-size:1.2rem}.serviceMedia{width:100%;max-height:330px;object-fit:cover;border-radius:18px;margin:12px 0 18px}.footer{padding:38px 0 100px;color:#aaa}.sticky{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:45;width:min(760px,calc(100% - 20px));display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px;background:rgba(15,15,15,.94);border:1px solid #333;border-radius:18px}
-@media(max-width:850px){.services{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.service{min-height:140px}.section{padding:52px 0}}
-</style></head><body>
-<header class="topbar"><div class="wrap nav"><div class="brand">JUNIOR'S <span>BOXING LAB</span> + GRACE BODY WELLNESS</div><a class="btn" href="https://pocketsuite.io/book/gracebodywellness" target="_blank" rel="noopener">Book</a></div></header>
+:root{
+--bg:#090909;--panel:#151515;--text:#f6f6f6;--muted:#bbb;
+--red:#e43b32;--line:#303030;--radius:22px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit}
+.wrap{width:min(1160px,calc(100% - 28px));margin:auto}
+.section{padding:70px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;color:#ff8f89;font-weight:800}
+h1,h2,h3{line-height:1.05}
+.lead,.mini{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:999px;padding:13px 18px;font-weight:800;text-decoration:none;cursor:pointer;background:var(--red);color:#fff}
+.btn.secondary{background:#fff;color:#111}
+.btn.ghost{background:transparent;border:1px solid #555}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+.topbar{position:sticky;top:0;z-index:40;background:rgba(9,9,9,.92);border-bottom:1px solid #252525}
+.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:950}
+.brand span{color:var(--red)}
+
+.hero{
+min-height:78vh;
+display:grid;
+align-items:end;
+background:
+linear-gradient(0deg,rgba(0,0,0,.90),rgba(0,0,0,.15)),
+url('IMG_3648.jpeg') center/cover;
+}
+.hero .content{padding:100px 0 60px}
+.hero h1{font-size:clamp(3rem,8vw,6.3rem);letter-spacing:-.05em;margin:.5rem 0}
+.hero p{max-width:760px;font-size:1.1rem}
+
+.grid{display:grid;gap:16px}
+.services{grid-template-columns:repeat(4,1fr);margin-top:28px}
+.card{background:linear-gradient(#181818,#111);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.service{cursor:pointer;min-height:155px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;color:inherit}
+.service h3{margin:.4rem 0}
+.service p{color:var(--muted);margin:0}
+
+/* MEDIA */
+.mediaGrid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:14px;
+margin-top:28px;
+}
+.mediaGrid img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+border:1px solid #333;
+background:#111;
+}
+.videoBox{
+margin-top:18px;
+background:#111;
+border:1px solid #333;
+border-radius:22px;
+overflow:hidden;
+}
+.videoBox video{
+display:block;
+width:100%;
+max-height:650px;
+background:#000;
+}
+
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(0,0,0,.84)}
+.modal.open{display:flex}
+.modalBox{width:min(720px,100%);max-height:88vh;overflow:auto;background:#111;border:1px solid #363636;border-radius:26px;padding:25px;position:relative}
+.close{float:right;width:38px;height:38px;border-radius:50%;border:1px solid #444;background:#1d1d1d;color:#fff;font-size:1.2rem}
+.serviceMedia{width:100%;max-height:330px;object-fit:cover;border-radius:18px;margin:12px 0 18px}
+
+.footer{padding:38px 0 100px;color:#aaa}
+
+.sticky{
+position:fixed;bottom:12px;left:50%;transform:translateX(-50%);
+z-index:45;width:min(760px,calc(100% - 20px));
+display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
+padding:8px;background:rgba(15,15,15,.94);
+border:1px solid #333;border-radius:18px
+}
+
+@media(max-width:850px){
+.services{grid-template-columns:repeat(2,1fr)}
+.mediaGrid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px){
+.service{min-height:140px}
+.section{padding:52px 0}
+.mediaGrid{grid-template-columns:1fr}
+.mediaGrid img{height:360px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<div class="wrap nav">
+<div class="brand">JUNIOR'S <span>BOXING LAB</span> + GRACE BODY WELLNESS</div>
+<a class="btn" href="https://pocketsuite.io/book/gracebodywellness" target="_blank" rel="noopener">Book</a>
+</div>
+</header>
+
 <main>
-<section class="hero"><div class="wrap content"><div class="eyebrow">Pittsburgh • Boxing • Fitness • Wellness</div><h1>Train Hard.<br>Recover Well.<br>Live Strong.</h1><p>Junior's Boxing & Fitness Lab and Grace Body Wellness combine training, recovery therapies and wellness coaching under one roof.</p><div class="actions"><a class="btn" href="#services">Explore Services</a><a class="btn secondary" href="https://pocketsuite.io/book/gracebodywellness" target="_blank" rel="noopener">Book in PocketSuite</a></div></div></section>
-<section class="section" id="services"><div class="wrap"><div class="eyebrow">Tap any service</div><h2>Training + Recovery + Wellness</h2><p class="lead">Every service opens with details and the appropriate next step.</p><div class="grid services" id="serviceGrid"></div></div></section>
-<section class="section"><div class="wrap"><div class="card"><div class="eyebrow">GLP-1 + Peptide Partner</div><h2>Explore Celara Med</h2><p class="lead">Learn more about available medical wellness options through Grace Body Wellness's Celara Med partner page.</p><div class="actions"><a class="btn" href="https://celaramed.com/GBW" target="_blank" rel="noopener">Explore Celara Med</a></div></div></div></section>
-<section class="section"><div class="wrap"><div class="eyebrow">Connect</div><h2>Follow + Book</h2><div class="socials"><a class="btn secondary" href="https://pocketsuite.io/book/gracebodywellness" target="_blank" rel="noopener">PocketSuite</a><a class="btn ghost" href="https://www.instagram.com/boxinglab27/" target="_blank" rel="noopener">Instagram</a><a class="btn ghost" href="https://www.facebook.com/share/1Ca9b2KaHA/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a><a class="btn ghost" href="https://www.facebook.com/share/1Q5mbUPfNR/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook 2</a></div></div></section>
-</main>
-<footer class="footer"><div class="wrap"><strong>Junior's Boxing & Fitness Lab + Grace Body Wellness</strong><br>Train Hard. Recover Well. Live Strong.</div></footer>
-<div class="sticky"><a class="btn" href="#services">Services</a><a class="btn secondary" href="https://pocketsuite.io/book/gracebodywellness" target="_blank" rel="noopener">Book</a><a class="btn ghost" href="https://www.instagram.com/boxinglab27/" target="_blank" rel="noopener">Instagram</a></div>
-<div class="modal" id="serviceModal"><div class="modalBox"><button class="close" data-close>×</button><div class="eyebrow">Service Information</div><h3 id="serviceTitle"></h3><img id="serviceImg" class="serviceMedia" alt=""><p id="serviceText"></p><div class="actions" id="serviceActions"></div></div></div>
-<script>
-const BOOK='https://pocketsuite.io/book/gracebodywellness';
-const CELARA='https://celaramed.com/GBW';
-const services=[
-['Boxing','Technical boxing, conditioning and confidence-building for beginners through experienced athletes.','assets/build-09.jpeg','Book Boxing',BOOK],
-['Strength Class','Progressive strength training in a supportive, coached environment.','assets/build-08.jpeg','Book Strength',BOOK],
-['Kids Fitness','Age-appropriate movement, confidence and conditioning for young athletes.','assets/build-07.jpeg','Book Kids Fitness',BOOK],
-['Massage','Hands-on bodywork for recovery, relaxation and performance support.','assets/build-06.jpeg','Book Massage',BOOK],
-['Facials','Skin-focused esthetic services through Grace Body Wellness.','assets/build-05.jpeg','Book Facial',BOOK],
-['Head Spa','A calming scalp and head-spa experience designed for relaxation and renewal.','assets/build-04.jpeg','Book Head Spa',BOOK],
-['Stretching','Guided stretch and mobility work to help you move better and recover well.','assets/build-03.jpeg','Book Stretch',BOOK],
-['CRYO-Contouring','Body-contouring and recovery-focused cryo services.','assets/build-02.jpeg','Book CRYO',BOOK],
-['Testing / Supplements','Personalized wellness testing and supplement guidance.','assets/build-01.jpeg','Book Consultation',BOOK],
-['12 Week Program','Structured coaching focused on strength, wellness and consistency.','assets/build-09.jpeg','Book Consultation',BOOK],
-['GLP-1 Program','Wellness support for clients using GLP-1 medications, including habits, movement, nutrition and accountability.','assets/build-08.jpeg','Explore Celara Med',CELARA],
-['Peptides','Education and wellness support around peptide-based programs and recovery goals.','assets/build-07.jpeg','Explore Celara Med',CELARA]
-];
-const grid=document.getElementById('serviceGrid');
-services.forEach((s,i)=>{let b=document.createElement('button');b.className='card service';b.innerHTML=`<div>↗</div><div><h3>${s[0]}</h3><p>Tap for details</p></div>`;b.onclick=()=>openService(i);grid.appendChild(b)});
-function openService(i){const s=services[i];document.getElementById('serviceTitle').textContent=s[0];document.getElementById('serviceText').textContent=s[1];const im=document.getElementById('serviceImg');im.src=s[2];im.alt=s[0];document.getElementById('serviceActions').innerHTML=`<a class="btn" href="${s[4]}" target="_blank" rel="noopener">${s[3]}</a><button class="btn secondary" data-close onclick="closeModal()">Keep Browsing</button>`;document.getElementById('serviceModal').classList.add('open');document.body.style.overflow='hidden'}
-function closeModal(){document.getElementById('serviceModal').classList.remove('open');document.body.style.overflow=''}
-document.querySelector('[data-close]').onclick=closeModal;document.getElementById('serviceModal').onclick=e=>{if(e.target.id==='serviceModal')closeModal()};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-</script></body></html>
+
+<section class="hero">
+<div class="wrap content">
+<div class="eyebrow">Pittsburgh • Boxing • Fitness • Wellness</div>
+
+<h1>Train Hard.<br>Recover Well.<br>Live Strong.</h1>
+
+<p>
+Junior's Boxing & Fitness Lab and Grace Body Wellness combine elite training,
+recovery therapies and wellness coaching to help you move better, feel stronger
+and live with purpose.
+</p>
+
+<div class="actions">
+<a class="btn" href="#services">Explore Services</a>
+<a class="btn secondary" href="#transformation">See the Transformation</a>
+<a class="btn ghost" href="#videos">Watch Video</a>
+</div>
+</div>
+</section>
+
+
+<section class="section" id="services">
+<div class="wrap">
+
+<div class="eyebrow">Tap any service</div>
+<h2>Training + Recovery + Wellness</h2
